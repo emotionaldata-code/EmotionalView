@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "emotional-view",
+  "version": "1.0",
+  "devtools_page": "devtools.html",
+  "permissions": ["scripting", "activeTab"],
+  "host_permissions": ["<all_urls>"]
+}
